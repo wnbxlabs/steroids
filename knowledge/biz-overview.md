@@ -5,7 +5,7 @@
 **License:** MIT.
 **Required Ruby:** `>= 3.3`. **Required Rails:** `>= 7` (Gemfile pins `~> 7.1`).
 **Author:** Paul Reboh (`paul@reboh.net`).
-**Repo:** https://github.com/wnbx-net/steroids.
+**Repo:** https://github.com/wnbxlabs/steroids.
 
 ## Why it exists
 
